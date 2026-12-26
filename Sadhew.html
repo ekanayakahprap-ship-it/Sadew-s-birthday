@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>සදෙව්ගෙ Birthday එක</title>
+<style>
+  body{margin:0;font-family:sans-serif;text-align:center;background:linear-gradient(#dff5d2,#fff7d6);color:#234d20;padding:20px}
+  h1{font-size:28px;margin:10px 0}
+  h2{font-size:38px;margin:5px 0;color:#e65100}
+  .age{font-size:60px;font-weight:bold;color:#2e7d32}
+  img{width:260px;height:260px;object-fit:cover;border-radius:50%;border:8px solid #66bb6a}
+  .card{background:white;border-radius:20px;padding:20px;margin:20px auto;max-width:420px;box-shadow:0 4px 15px rgba(0,0,0,.15);font-size:19px;line-height:1.7}
+  a.btn{display:block;background:#25d366;color:white;text-decoration:none;font-size:20px;font-weight:bold;padding:16px;border-radius:50px;margin:15px auto;max-width:380px}
+  a.map{background:#4285f4}
+  #count{font-size:22px;font-weight:bold;color:#e65100}
+</style>
+</head>
+<body>
+  <div style="font-size:55px">🦖 🎂 🦕</div>
+  <h1>ඔයාලා හැමෝටම ආරාධනා කරනවා!</h1>
+  <img src="sadew.jpg" alt="සදෙව්">
+  <h2>සදෙව් ඉඳුවර ඒකනායක</h2>
+  <div class="age">අවුරුදු 4 යි!</div>
+
+  <div class="card">
+    📅 <b>2026 දෙසැම්බර් 31</b><br>
+    🕟 හවස <b>4.30</b> ට<br>
+    📍 87/A/1, පොහොන්නරුව, මිරිගම<br><br>
+    <div id="count"></div>
+  </div>
+
+  <a class="btn" href="https://wa.me/94712570947?text=අපි%20සදෙව්ගෙ%20birthday%20එකට%20එනවා!">💬 WhatsApp එකෙන් එනවා කියන්න</a>
+  <a class="btn map" href="https://www.google.com/maps/search/87/A/1+Pohonnaruwa+Mirigama">📍 එන විදිහ බලන්න</a>
+
+  <p style="font-size:20px">🦖 Dinosaur Party එකට එන්න ලෑස්ති වෙන්න! 🦕</p>
+
+<script>
+  const party = new Date("2026-12-31T16:30:00");
+  setInterval(() => {
+    const d = party - new Date();
+    if (d < 0) { document.getElementById("count").innerText = "🎉 Party එක පටන් අරන්!"; return; }
+    const days = Math.floor(d/86400000), hrs = Math.floor(d/3600000)%24, min = Math.floor(d/60000)%60;
+    document.getElementById("count").innerText = `තව දවස් ${days} යි, පැය ${hrs} යි, විනාඩි ${min} යි!`;
+  }, 1000);
+</script>
+</body>
+</html>
